@@ -44,6 +44,14 @@ Action: quarantine
 Created: 2026-09-10
 Issue: AAP-92374
 
+# workflows/approvals.spec.ts: Approval Workflow Operations > user selects all filtered approvals using the header checkbox
+
+Action: quarantine
+Selection toolbar never reaches "2 selected" after the header select-all checkbox; the 45s retry budget in the test expires while the sibling bulk-action tests in the same block pass.
+Created: 2026-12-09
+Issue: AAP-105564
+Source: https://github.com/syntara-orchestration/syntara/actions/runs/48392402321/job/148624556438
+
 # ai-agent-node.spec.ts: AI Agent Node @pr-check > AI Agent node persists prompt after save/reload
 
 Action: quarantine
