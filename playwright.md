@@ -71,3 +71,51 @@ Action: quarantine
 Created: 2026-09-22
 Issue: AAP-93989
 Source: https://github.com/syntara-orchestration/syntara/actions/runs/35774737188/job/106907244077
+
+# configuration-navigation.spec.ts: Configuration Navigation & Tabs > opens an Integrations sub-navigation link in a new tab on modified click
+
+Action: quarantine
+Reason: Modified click timed out waiting for the new page.
+Created: 2026-12-09
+Issue: [AAP-105522](https://redhat.atlassian.net/browse/AAP-105522)
+Source: https://app.currents.dev/run/bfaff6bd4f561401
+
+# identity-provider-cancel-navigation.spec.ts: Add OIDC provider Cancel navigation > modified click opens authentication in a new tab and preserves the form
+
+Action: quarantine
+Reason: Modified click timed out waiting for the authentication page.
+Created: 2026-12-09
+Issue: [AAP-105522](https://redhat.atlassian.net/browse/AAP-105522)
+Source: https://app.currents.dev/run/dcf609080b3a1d4
+
+# pagination.spec.ts: Pagination Navigation — Workflows > next/previous page buttons navigate between pages
+
+Action: quarantine
+Reason: Setup failed because no workflows were available.
+Created: 2026-12-09
+Issue: [AAP-105523](https://redhat.atlassian.net/browse/AAP-105523)
+Source: https://app.currents.dev/run/7b39a701abd8c6db
+
+# pagination.spec.ts: Pagination Footer — Integrations > pagination footer is visible
+
+Action: quarantine
+Reason: Integration seeding returned a retryable HTTP 500.
+Created: 2026-12-09
+Issue: [AAP-105525](https://redhat.atlassian.net/browse/AAP-105525)
+Source: https://app.currents.dev/run/7b39a701abd8c6db
+
+# task-agent-structured-output.spec.ts: Task Agent Structured Output > empty schema is valid (optional field)
+
+Action: quarantine
+Reason: Setup could not determine the builder project.
+Created: 2026-12-09
+Issue: [AAP-105524](https://redhat.atlassian.net/browse/AAP-105524)
+Source: https://app.currents.dev/run/7b39a701abd8c6db
+
+# workflows/retry-from-failure-live.spec.ts: Retry from failure — real backend > retry override changes the failed run only and the real retry reuses upstream output @pr-check
+
+Action: quarantine
+Reason: Retried execution remained running past the 90-second wait.
+Created: 2026-12-09
+Issue: [AAP-105527](https://redhat.atlassian.net/browse/AAP-105527)
+Source: https://app.currents.dev/run/5923dc474e249535
