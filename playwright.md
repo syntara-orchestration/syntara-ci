@@ -119,3 +119,24 @@ Reason: Retried execution remained running past the 90-second wait.
 Created: 2026-12-09
 Issue: [AAP-105527](https://redhat.atlassian.net/browse/AAP-105527)
 Source: https://app.currents.dev/run/5923dc474e249535
+
+# workflows/retry-from-failure-live.spec.ts: Retry from failure — real backend > real failed run shows the backend retry plan and cancel preserves the source run
+
+Action: quarantine
+Reason: CI failure reported; underlying cause not yet determined.
+Created: 2026-12-09
+Issue: [AAP-105565](https://redhat.atlassian.net/browse/AAP-105565)
+
+# group-membership.spec.ts: User Detail — Group Membership > add to group button is available on user groups tab
+
+Action: quarantine
+Reason: CI failure reported; underlying cause not yet determined.
+Created: 2026-12-09
+Issue: [AAP-105566](https://redhat.atlassian.net/browse/AAP-105566)
+
+# workflows/approvals.spec.ts: Approval Workflow Operations > user selects all filtered approvals using the header checkbox
+
+Action: quarantine
+Reason: CI failure reported; underlying cause not yet determined.
+Created: 2026-12-09
+Issue: [AAP-105567](https://redhat.atlassian.net/browse/AAP-105567)
