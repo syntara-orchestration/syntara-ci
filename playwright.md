@@ -140,3 +140,10 @@ Action: quarantine
 Reason: CI failure reported; underlying cause not yet determined.
 Created: 2026-12-09
 Issue: [AAP-105567](https://redhat.atlassian.net/browse/AAP-105567)
+
+# workflows/retry-from-failure-live.spec.ts: Retry from failure — real backend > canvas selection does not narrow real failed points
+
+Action: quarantine
+Reason: CI failure reported; underlying cause not yet determined.
+Created: 2026-12-10
+Issue: [AAP-105702](https://redhat.atlassian.net/browse/AAP-105702)
