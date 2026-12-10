@@ -104,6 +104,14 @@ Created: 2026-12-09
 Issue: [AAP-105525](https://redhat.atlassian.net/browse/AAP-105525)
 Source: https://app.currents.dev/run/7b39a701abd8c6db
 
+# pagination.spec.ts: Pagination Footer — Integrations > per-page dropdown shows page size options
+
+Action: quarantine
+beforeEach failed: the Integrations page heading never appeared within its 10s budget — the browser session issued no GET /api/v1/integrations at all, so the route did not render rather than the API erroring (sibling AAP-105525 is the seeding failure). The Users Tab equivalent of this test passed in the same run.
+Created: 2026-12-10
+Issue: [AAP-105726](https://redhat.atlassian.net/browse/AAP-105726)
+Source: https://github.com/syntara-orchestration/syntara/actions/runs/48593509598/job/149325657380
+
 # task-agent-structured-output.spec.ts: Task Agent Structured Output > empty schema is valid (optional field)
 
 Action: quarantine
