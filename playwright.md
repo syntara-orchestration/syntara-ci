@@ -155,3 +155,11 @@ Action: quarantine
 Reason: CI failure reported; underlying cause not yet determined.
 Created: 2026-12-10
 Issue: [AAP-105702](https://redhat.atlassian.net/browse/AAP-105702)
+
+# credential-dynamic-forms.spec.ts: Dynamic Credential Form Rendering > HTTP Basic Auth: validation shows errors for required fields
+
+Action: quarantine
+The check never reached its named assertions: the credential-type dropdown option matching /^HTTP Basic Auth/ never became clickable and the test burned its full 120s budget in the selector helper. Both siblings using the same dropdown and locator passed in the same run.
+Created: 2026-12-10
+Issue: [AAP-105733](https://redhat.atlassian.net/browse/AAP-105733)
+Source: https://github.com/syntara-orchestration/syntara/actions/runs/48610381293/job/149386540558
